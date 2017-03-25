@@ -9,7 +9,7 @@ Welcome to the outlookgreeting wiki!
 3. Your developer ribbon is ready, click on Macro
 ![](https://github.com/pub12/outlookgreeting/blob/master/images/ol_developer.png)
 
-4. Copy and paste the VBA code from the code.txt file in this repository
+4. Copy and paste the VBA code from the [greeting.vba](https://github.com/pub12/outlookgreeting/blob/master/greeting.vba) file in this repository
 ![](https://github.com/pub12/outlookgreeting/blob/master/images/ol_macr.png)
 
 5. Go to References menu in the macro screen, and ensure the following references are all enabled
